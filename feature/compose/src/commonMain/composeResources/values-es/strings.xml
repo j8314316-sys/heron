@@ -1,0 +1,56 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="heron">Heron</string>
+    <string name="back">Volver</string>
+    <string name="post">Publicar</string>
+    <string name="remove_quoted_post">Quitar la publicación citada.</string>
+    <string name="remove_shared_record">Quitar %1$s compartido.</string>
+    <string name="remove_link_preview">Quitar la vista previa del enlace.</string>
+    <string name="sending_post">Enviando publicación…</string>
+    <string name="saving_draft">Guardando borrador…</string>
+    <string name="drafts">Borradores</string>
+    <string name="save_draft_dialog_title">¿Guardar borrador?</string>
+    <string name="save_draft_dialog_text">Guarda esta publicación como borrador para terminarla más tarde.</string>
+    <string name="save_draft">Guardar borrador</string>
+    <string name="discard">Descartar</string>
+    <string name="keep_editing">Seguir editando</string>
+    <string name="drafts_empty_title">Sin borradores</string>
+    <string name="drafts_empty_description">Aquí aparecerán las publicaciones que guardes como borradores.</string>
+    <string name="draft_delete">Eliminar borrador</string>
+    <string name="draft_untitled">Borrador vacío</string>
+    <string name="draft_media_count">%1$d elementos multimedia</string>
+    <string name="remove_media">Quitar multimedia.</string>
+    <string name="unsupported_video">Ese vídeo está en un formato que no se puede publicar. Prueba con un MP4 o un MOV.</string>
+    <string name="alt_text_add">Añadir texto alternativo</string>
+    <string name="alt_text_descriptive">Texto alternativo descriptivo</string>
+    <string name="alt_text">Texto alternativo</string>
+    <string name="post_language">Idioma de la publicación</string>
+    <string name="post_language_title">Idiomas de la publicación</string>
+    <string name="post_language_search">Buscar idiomas</string>
+    <string name="add_gif">Añadir GIF</string>
+    <string name="add_event">Añadir evento</string>
+    <string name="gif_search_placeholder">Buscar en KLIPY</string>
+    <string name="gif_category_trending">GIF de tendencia</string>
+    <string name="gif_category_love">GIF de amor</string>
+    <string name="gif_category_happy">GIF alegres</string>
+    <string name="gif_category_sad">GIF tristes</string>
+    <string name="gif_category_party">GIF de fiesta</string>
+    <string name="gif_category_yes">GIF de sí</string>
+    <string name="gifs_empty_title">No se han encontrado GIF</string>
+    <string name="gifs_empty_description">Prueba con otra búsqueda.</string>
+</resources>

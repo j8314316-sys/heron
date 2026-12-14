@@ -1,0 +1,33 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="go_back">Volver</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausar</string>
+    <string name="skip_5">Adelantar 5 segundos</string>
+    <string name="rewind_5">Retroceder 5 segundos</string>
+    <string name="mute_video">Silenciar vídeo</string>
+    <string name="unmute_video">Activar el sonido del vídeo</string>
+    <string name="download">Descargar</string>
+    <string name="download_complete">Descarga completada</string>
+    <string name="download_failed">La descarga ha fallado</string>
+    <string name="reply_hint">Escribe una respuesta…</string>
+    <string name="reply_desc">Campo de respuesta</string>
+    <string name="reply_send">Responder</string>
+    <string name="expand_alt_text">Mostrar el texto alternativo completo</string>
+    <string name="collapse_alt_text">Contraer el texto alternativo</string>
+</resources>

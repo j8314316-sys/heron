@@ -1,0 +1,50 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="back">Volver</string>
+    <string name="reply">Responder</string>
+    <string name="push">Push</string>
+    <string name="push_and_in_app">En la app, push</string>
+    <string name="push_notifications">Notificaciones push</string>
+    <string name="off">Desactivadas</string>
+    <string name="from">De</string>
+    <string name="in_app">Notificaciones en la app</string>
+    <string name="in_app_notifications">Notificaciones en la app</string>
+    <string name="everyone">Todo el mundo</string>
+    <string name="people_you_follow">Personas que sigues</string>
+    <string name="people_i_follow">Personas que sigo</string>
+    <string name="notif_likes_title">Me gusta</string>
+    <string name="notif_new_followers_title">Nuevos seguidores</string>
+    <string name="notif_replies_title">Respuestas</string>
+    <string name="notif_mentions_title">Menciones</string>
+    <string name="notif_quotes_title">Publicaciones citadas</string>
+    <string name="notif_reposts_title">Republicaciones</string>
+    <string name="notif_everything_else_title">Todo lo demás</string>
+    <string name="notif_activity_from_others_title">Actividad de otras personas</string>
+    <string name="notif_likes_via_repost_title">Me gusta a través de republicaciones</string>
+    <string name="notif_reposts_via_repost_title">Republicaciones a través de republicaciones</string>
+    <string name="notif_likes_desc">Recibe notificaciones cuando a la gente le gusten tus publicaciones</string>
+    <string name="notif_new_followers_desc">Recibe notificaciones cuando alguien te siga</string>
+    <string name="notif_replies_desc">Recibe notificaciones cuando la gente responda a tus publicaciones</string>
+    <string name="notif_mentions_desc">Recibe notificaciones cuando te mencionen en una publicación</string>
+    <string name="notif_quotes_desc">Recibe notificaciones cuando alguien cite tus publicaciones</string>
+    <string name="notif_reposts_desc">Recibe notificaciones cuando la gente republique tu contenido</string>
+    <string name="notif_activity_from_others_desc">Recibe notificaciones sobre publicaciones y respuestas de cuentas que sigues</string>
+    <string name="notif_likes_via_repost_desc">Recibe notificaciones cuando a la gente le gusten tus republicaciones</string>
+    <string name="notif_reposts_via_repost_desc">Recibe notificaciones cuando la gente republique tu republicación</string>
+    <string name="notif_everything_else_desc">Notificaciones de todo, como cuando alguien se une con uno de tus paquetes de inicio</string>
+</resources>
