@@ -1,0 +1,58 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="back">Volver</string>
+    <string name="reply">Responder</string>
+    <string name="save">Guardar</string>
+    <string name="edit_profile">Editar perfil</string>
+    <string name="edit_banner_icon">Editar imagen de cabecera</string>
+    <string name="edit_avatar_icon">Editar avatar</string>
+    <string name="display_name">Nombre visible</string>
+    <string name="pronouns">Pronombres</string>
+    <string name="description">Descripción</string>
+    <string name="character_limit">%1$s debe tener %2$d caracteres o menos</string>
+    <string name="duplicate_profile_update">Tu perfil se está actualizando.</string>
+    <string name="failed_profile_update">No se puede actualizar tu perfil ahora mismo.</string>
+    <string name="profile_background_update">Actualizando tu perfil en segundo plano…</string>
+    <string name="profile_updating">Actualizando…</string>
+    <string name="tab_bio">Biografía</string>
+    <string name="tab_profile_tabs">Pestañas del perfil</string>
+    <string name="tab_profile_feeds">Feeds del perfil que se pueden fijar</string>
+    <string name="shown_tabs">Pestañas del perfil fijadas</string>
+    <string name="other_tabs">Pestañas del perfil sin fijar</string>
+    <string name="tab_drop_target_hint">Suelta pestañas aquí para personalizar las que se muestran en tu perfil.</string>
+    <string name="tab_links">Enlaces</string>
+    <string name="links_description">Los enlaces se muestran como botones bajo tu biografía. Toca un enlace para editarlo o mantén pulsado para arrastrarlo a su sitio.</string>
+    <string name="links_empty">Aún no has añadido ningún enlace.</string>
+    <string name="link_add">Añadir enlace</string>
+    <string name="link_add_title">Añadir un enlace</string>
+    <string name="link_edit_title">Editar enlace</string>
+    <string name="link_sheet_description">Los enlaces se muestran como botones bajo tu biografía.</string>
+    <string name="link_url">Enlace</string>
+    <string name="link_url_placeholder">tusitio.com</string>
+    <string name="link_title">Título (opcional)</string>
+    <string name="link_title_placeholder">p. ej. Portafolio</string>
+    <string name="link_title_count">%1$d/%2$d</string>
+    <string name="link_save">Guardar enlace</string>
+    <string name="link_remove">Quitar enlace</string>
+    <string name="link_error_title_length">Los títulos deben tener %1$d caracteres o menos.</string>
+    <string name="link_error_invalid">Eso no parece un enlace web.</string>
+    <string name="link_error_insecure">Usa un enlace https. Los enlaces http sin cifrar pueden manipularse.</string>
+    <string name="link_error_shortener">Los acortadores de enlaces ocultan adónde lleva un enlace. Usa el enlace completo.</string>
+    <string name="link_error_duplicate">Ya has añadido este enlace.</string>
+    <string name="link_limit_reached">Puedes añadir hasta %1$d enlaces.</string>
+</resources>

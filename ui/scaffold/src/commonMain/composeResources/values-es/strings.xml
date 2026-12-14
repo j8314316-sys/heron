@@ -1,0 +1,63 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="home">Inicio</string>
+    <string name="search">Buscar</string>
+    <string name="messages">Mensajes</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="profile">Perfil</string>
+    <string name="auth">Autenticación</string>
+    <string name="splash">Pantalla inicial</string>
+    <string name="post">Publicar</string>
+    <string name="sign_in_prompt">Inicia sesión para realizar esta acción.</string>
+    <string name="signed_out">Has cerrado sesión</string>
+    <string name="share">Compartir</string>
+    <string name="identity_account_add">Añadir cuenta</string>
+    <string name="identity_account_switching">Cambiando de cuenta</string>
+    <string name="identity_account_switch_reauth">Es necesario volver a autenticarse</string>
+    <string name="offline_title">Estás sin conexión</string>
+    <string name="offline_description">No tienes conexión a internet. Los cambios se sincronizarán cuando vuelvas a conectarte.</string>
+    <string name="failed_write_title">No se ha podido guardar un cambio</string>
+    <string name="failed_write_view_details">Ver detalles</string>
+    <string name="close">Cerrar</string>
+    <string name="not_found_title">Página no encontrada</string>
+    <string name="not_found_description">Esta página no existe o puede que se haya movido.</string>
+    <string name="go_back">Volver</string>
+    <string name="go_home">Ir al inicio</string>
+    <string name="notification_channel_new_followers">Nuevos seguidores</string>
+    <string name="notification_channel_likes">Me gusta</string>
+    <string name="notification_channel_likes_repost">Me gusta en tus republicaciones</string>
+    <string name="notification_channel_mentions">Menciones</string>
+    <string name="notification_channel_quotes">Citas</string>
+    <string name="notification_channel_replies">Respuestas</string>
+    <string name="notification_channel_reposts">Republicaciones</string>
+    <string name="notification_channel_repost_reposts">Republicaciones de tus republicaciones</string>
+    <string name="notification_channel_standard_publications">Publicaciones suscritas</string>
+    <string name="notification_channel_misc">Varios</string>
+    <string name="notification_channel_background_tasks">Subidas y descargas</string>
+    <string name="background_task_downloading">Descargando</string>
+    <string name="background_task_syncing">Sincronizando</string>
+    <string name="notification_permissions_dialog_title">Notificaciones push</string>
+    <string name="notification_permissions_request_dialog_text">Heron puede enviar notificaciones push a tu dispositivo cuando la gente interactúe con tus datos públicos, como publicaciones, me gusta y republicaciones.
+      \nLas notificaciones push solo se generan para datos públicos y no se envían por los mensajes directos, porque no son públicos.
+      \n¿Quieres activar las notificaciones push?
+  </string>
+  <string name="notification_permissions_denied_dialog_text">Puedes abrir la app en cualquier momento para consultar tus notificaciones o conceder más tarde el permiso de notificaciones push. Recuerda que Heron solo puede enviar notificaciones push de tus datos públicos, como publicaciones, me gusta y republicaciones.
+      \nPara activarlas en el futuro, puedes hacerlo desde la pantalla de ajustes de tu dispositivo.
+      \n¿Quieres ir a los ajustes del dispositivo para ver tus opciones?
+  </string>
+</resources>

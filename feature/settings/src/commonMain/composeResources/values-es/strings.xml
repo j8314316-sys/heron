@@ -1,0 +1,75 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="back">Volver</string>
+    <string name="reply">Responder</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="cancel">Cancelar</string>
+    <string name="sign_out_confirmation">¿Seguro que quieres cerrar sesión?</string>
+    <string name="open_source_licenses">Licencias de código abierto</string>
+    <string name="settings">Ajustes</string>
+    <string name="inference">Inferencia</string>
+    <string name="close">Cerrar</string>
+    <string name="give_feedback">Enviar comentarios</string>
+    <string name="view_website">Ver sitio web</string>
+    <string name="switch_account">Cambiar de cuenta</string>
+    <string name="switching_account">Cambiando de cuenta</string>
+    <string name="switching_to_account">Cambiando a @%s…</string>
+    <string name="please_wait">Espera…</string>
+    <string name="switch_account_failed">No se pudo cambiar de cuenta</string>
+    <string name="add_another_account">Añadir otra cuenta</string>
+    <string name="add_or_reauthenticate_account">Añadir o volver a autenticar una cuenta</string>
+    <string name="content_and_media">Contenido y multimedia</string>
+    <string name="refresh_timelines_on_launch">Actualizar las cronologías al iniciar</string>
+    <string name="reset_navigation_on_launch">Restablecer la navegación al iniciar</string>
+    <string name="moderation">Moderación</string>
+    <string name="tasks">Tareas</string>
+    <string name="publication_subscriptions">Suscripciones a publicaciones</string>
+    <string name="appearance">Aspecto</string>
+    <string name="theme">Tema</string>
+    <string name="theme_default">Predeterminado</string>
+    <string name="theme_dynamic">Fondo de pantalla (dinámico)</string>
+    <string name="theme_agami">Garza agamí</string>
+    <string name="theme_black">Garza negra</string>
+    <string name="theme_blue">Garza azul</string>
+    <string name="theme_capped">Garza capirotada</string>
+    <string name="theme_green">Garcilla verde</string>
+    <string name="theme_pied">Garceta pía</string>
+    <string name="theme_reddish">Garceta rojiza</string>
+    <string name="theme_tricolored">Garceta tricolor</string>
+    <string name="dark_theme">Tema oscuro</string>
+    <string name="dark_theme_system">Predeterminado del sistema</string>
+    <string name="dark_theme_light">Claro</string>
+    <string name="dark_theme_dark">Oscuro</string>
+    <string name="use_compact_navigation">Usar barra de navegación inferior compacta</string>
+    <string name="use_blurred_headers">Desenfocar encabezados</string>
+    <string name="bottom_navigation_on_scroll">Comportamiento de la barra de navegación inferior al desplazarte</string>
+    <string name="bottom_navigation_partially_collapse">Contraerla mostrando todos los elementos</string>
+    <string name="bottom_navigation_hide">Ocultarla</string>
+    <string name="bottom_navigation_fully_collapse">Contraerla hasta el elemento actual</string>
+    <string name="auto_play_timeline_videos">Reproducir vídeos automáticamente en la cronología</string>
+    <string name="auto_play_timeline_gifs">Reproducir los GIF automáticamente en la cronología</string>
+    <string name="show_post_engagement_metrics">Mostrar métricas de interacción de las publicaciones</string>
+    <string name="show_trending_topics">Mostrar temas de tendencia</string>
+    <string name="allow_all_timeline_presentations">Permitir todos los tipos de presentación para las cronologías</string>
+    <string name="following_feed_preferences">Preferencias del feed Siguiendo</string>
+    <string name="thread_preferences">Preferencias de hilos</string>
+    <string name="timeline_preferences_replies">Ocultar respuestas</string>
+    <string name="timeline_preferences_replies_by_unfollowed">Ocultar respuestas a personas que no sigues</string>
+    <string name="timeline_preferences_reposts">Ocultar republicaciones</string>
+    <string name="timeline_preferences_quote_reposts">Ocultar publicaciones citadas</string>
+</resources>

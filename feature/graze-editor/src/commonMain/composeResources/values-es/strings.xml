@@ -1,0 +1,282 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="add_filter">Añadir filtro</string>
+    <string name="remove_filter">Eliminar filtro</string>
+    <string name="add_item">Añadir elemento</string>
+    <string name="remove_item">Eliminar elemento</string>
+    <string name="edit_item">Editar elemento</string>
+    <string name="add_profile">Añadir perfil</string>
+    <string name="remove_profile">Eliminar perfil</string>
+    <string name="edit_profile">Editar perfil</string>
+    <string name="attribute_compare">Comparación de atributo</string>
+    <string name="selector">Selector</string>
+    <string name="value">Valor</string>
+    <string name="embed_type">Tipo de contenido insertado</string>
+    <string name="entity_matches">Coincidencia de entidades</string>
+    <string name="entity_type">Tipo de entidad</string>
+    <string name="unsupported_filter">Filtro no compatible</string>
+    <string name="values_comma_separated">Valores (separados por comas)</string>
+    <string name="entity_excludes">Exclusión de entidades</string>
+    <string name="regex_matches">Coincidencia con expresión regular</string>
+    <string name="regex_negation">Negación de expresión regular</string>
+    <string name="variable">Variable</string>
+    <string name="pattern">Patrón</string>
+    <string name="case_insensitive">No distingue mayúsculas</string>
+    <string name="regex_any">Alguna expresión regular</string>
+    <string name="terms_comma_separated">Términos (separados por comas)</string>
+    <string name="regex_none">Ninguna expresión regular</string>
+    <string name="social_graph">Grafo social</string>
+    <string name="username">Nombre de usuario</string>
+    <string name="direction">Dirección</string>
+    <string name="social_user_list">Lista social de usuarios</string>
+    <string name="dids_comma_separated">DID (separados por comas)</string>
+    <string name="social_starter_pack">Paquete de inicio social</string>
+    <string name="url">URL</string>
+    <string name="social_list_member">Miembro de lista social</string>
+    <string name="social_magic_audience">Audiencia mágica social</string>
+    <string name="audience_id">ID de audiencia</string>
+    <string name="text_similarity">Similitud de texto</string>
+    <string name="path">Ruta</string>
+    <string name="model_name">Nombre del modelo</string>
+    <string name="anchor_text">Texto de referencia</string>
+    <string name="threshold">Umbral</string>
+    <string name="threshold_percent">Umbral: %1$d%%</string>
+    <string name="model_probability">Probabilidad del modelo</string>
+    <string name="content_moderation">Moderación de contenido</string>
+    <string name="category">Categoría</string>
+    <string name="language_analysis">Análisis de idioma</string>
+    <string name="sentiment_analysis">Análisis de sentimiento</string>
+    <string name="financial_sentiment">Sentimiento financiero</string>
+    <string name="emotion_analysis">Análisis de emociones</string>
+    <string name="toxicity_analysis">Análisis de toxicidad</string>
+    <string name="topic_analysis">Análisis de temas</string>
+    <string name="text_arbitrary">Texto arbitrario</string>
+    <string name="image_nsfw">Imagen NSFW</string>
+    <string name="image_arbitrary">Imagen arbitraria</string>
+    <string name="language_name">Nombre del idioma</string>
+    <string name="sentiment_category">Categoría de sentimiento</string>
+    <string name="financial_category">Categoría financiera</string>
+    <string name="emotion_category">Categoría de emoción</string>
+    <string name="toxic_category">Categoría tóxica</string>
+    <string name="topic_label">Etiqueta de tema</string>
+    <string name="tag">Etiqueta</string>
+    <string name="graze_editor">Crear un feed de Graze</string>
+    <string name="no_display_name">Sin nombre de feed</string>
+    <string name="all_of_these_and">Coincide con todas estas</string>
+    <string name="any_of_these_or">Coincide con alguna de estas</string>
+    <string name="items_count">nivel %1$d, %2$d elementos</string>
+    <string name="unknown_filter">Filtro desconocido</string>
+    <string name="done">Listo</string>
+    <string name="error_fetching_graze_feed">Error al obtener el feed de Graze:\n %1$s</string>
+    <string name="error_saving_graze_feed">Error al guardar el feed de Graze:\n %1$s</string>
+    <string name="error_deleting_graze_feed">Error al eliminar el feed de Graze:\n %1$s</string>
+    <string name="search_to_feed_approximation">Este feed aproxima tu búsqueda y algunos filtros pueden coincidir de forma distinta. Revísalos antes de guardarlo.</string>
+    <string name="dropped_filters_title">Algunos filtros no se pueden previsualizar</string>
+    <string name="dropped_filters_message">Este feed usa filtros que la búsqueda no puede reproducir. Se omitirán, así que la vista previa puede mostrar más publicaciones que el feed.</string>
+    <string name="preview_anyway">Previsualizar de todos modos</string>
+    <string name="cancel">Cancelar</string>
+    <string name="edit_feed_name">Nombre del feed</string>
+    <string name="edit_feed_description">Descripción del feed</string>
+    <string name="delete_feed">Eliminar feed</string>
+    <string name="edit_feed">Editar feed</string>
+    <string name="edit_record_key">Editar clave del registro</string>
+    <string name="preview_feed">Previsualizar feed</string>
+
+    <string name="simple_filters">Filtros sencillos</string>
+    <string name="advanced_filters">Filtros avanzados</string>
+    <string name="images_only">Solo publicaciones con imágenes</string>
+    <string name="images_and_videos_only">Solo publicaciones con imágenes o vídeos</string>
+    <string name="posts_from_profiles">Publicaciones de estos perfiles</string>
+    <string name="posts_with_hashtags">Publicaciones con estos hashtags</string>
+
+    <!-- Descripciones de filtros hoja -->
+    <string name="desc_attribute_compare">Atributo: %1$s %2$s %3$s</string>
+    <string name="desc_embed_type">Contenido insertado: %1$s %2$s</string>
+    <string name="desc_entity_matches">Coincidencia de entidades: %1$s</string>
+    <string name="desc_entity_excludes">Exclusión de entidades: %1$s</string>
+    <string name="desc_regex_matches">Coincidencia con expresión regular: %1$s</string>
+    <string name="desc_regex_negation">Negación de expresión regular: %1$s</string>
+    <string name="desc_regex_any">Alguna expresión regular: %1$s</string>
+    <string name="desc_regex_none">Ninguna expresión regular: %1$s</string>
+    <string name="desc_social_graph">Grafo social: %1$s</string>
+    <string name="desc_social_user_list">Lista de usuarios: %1$d usuarios</string>
+    <string name="desc_social_starter_pack">Paquete de inicio: %1$s</string>
+    <string name="desc_social_list_member">Miembro de lista: %1$s</string>
+    <string name="desc_social_magic_audience">Audiencia mágica: %1$s</string>
+    <string name="desc_ml_similarity">Similitud de ML: %1$s</string>
+    <string name="desc_ml_probability">Probabilidad de ML: %1$s</string>
+    <string name="desc_ml_moderation">Moderación de contenido: %1$s</string>
+    <string name="desc_analysis">Análisis: %1$s</string>
+
+    <!-- Comparadores -->
+    <string name="comparator_label">Comparación</string>
+    <string name="comparator_equal">Es</string>
+    <string name="comparator_not_equal">No es</string>
+    <string name="comparator_greater_than">Mayor que</string>
+    <string name="comparator_less_than">Menor que</string>
+    <string name="comparator_greater_than_or_equal">Mayor o igual que</string>
+    <string name="comparator_less_than_or_equal">Menor o igual que</string>
+    <string name="comparator_in">Está en</string>
+    <string name="comparator_not_in">No está en</string>
+
+    <!-- Selectores de atributo -->
+    <string name="selector_text">Texto</string>
+    <string name="selector_reply">Respuesta</string>
+    <string name="selector_embed">Contenido insertado</string>
+    <string name="selector_user_handle">Nombre de usuario</string>
+    <string name="selector_mention_handle">Nombre de usuario mencionado</string>
+    <string name="selector_quote_author_handle">Nombre de usuario del autor de la cita</string>
+    <string name="selector_unknown">Selector desconocido</string>
+
+    <!-- Tipos de contenido insertado -->
+    <string name="embed_kind_label">Tipo de contenido insertado</string>
+    <string name="embed_kind_image">Imagen</string>
+    <string name="embed_kind_image_group">Grupo de imágenes</string>
+    <string name="embed_kind_gif">GIF</string>
+    <string name="embed_kind_link">Enlace</string>
+    <string name="embed_kind_post">Publicación citada</string>
+    <string name="embed_kind_video">Vídeo</string>
+
+    <!-- Tipos de entidad -->
+    <string name="entity_type_label">Tipo de entidad</string>
+    <string name="entity_type_hashtag">Hashtags</string>
+    <string name="entity_type_language">Idiomas</string>
+    <string name="entity_type_url">URL</string>
+    <string name="entity_type_mention">Menciones</string>
+    <string name="entity_type_domain">Dominios</string>
+
+    <!-- Categorías de moderación de contenido -->
+    <string name="moderation_category_sexual">Sexual</string>
+    <string name="moderation_category_hate">Odio</string>
+    <string name="moderation_category_violence">Violencia</string>
+    <string name="moderation_category_harassment">Acoso</string>
+    <string name="moderation_category_self_harm">Autolesiones</string>
+    <string name="moderation_category_sexual_minors">Sexual (menores)</string>
+    <string name="moderation_category_hate_threatening">Odio (amenazante)</string>
+    <string name="moderation_category_violence_graphic">Violencia (gráfica)</string>
+    <string name="moderation_category_ok">Correcto</string>
+    <string name="moderation_category_unknown">Desconocida</string>
+
+    <!-- Análisis: idioma -->
+    <string name="analysis_language_japanese">Japonés</string>
+    <string name="analysis_language_dutch">Neerlandés</string>
+    <string name="analysis_language_arabic">Árabe</string>
+    <string name="analysis_language_polish">Polaco</string>
+    <string name="analysis_language_german">Alemán</string>
+    <string name="analysis_language_italian">Italiano</string>
+    <string name="analysis_language_portuguese">Portugués</string>
+    <string name="analysis_language_turkish">Turco</string>
+    <string name="analysis_language_spanish">Español</string>
+    <string name="analysis_language_hindi">Hindi</string>
+    <string name="analysis_language_greek">Griego</string>
+    <string name="analysis_language_urdu">Urdu</string>
+    <string name="analysis_language_bulgarian">Búlgaro</string>
+    <string name="analysis_language_english">Inglés</string>
+    <string name="analysis_language_french">Francés</string>
+    <string name="analysis_language_chinese">Chino</string>
+    <string name="analysis_language_russian">Ruso</string>
+    <string name="analysis_language_thai">Tailandés</string>
+    <string name="analysis_language_swahili">Suajili</string>
+    <string name="analysis_language_vietnamese">Vietnamita</string>
+
+    <!-- Análisis: sentimiento -->
+    <string name="analysis_sentiment_positive">Positivo</string>
+    <string name="analysis_sentiment_negative">Negativo</string>
+    <string name="analysis_sentiment_neutral">Neutro</string>
+
+    <!-- Análisis: emoción -->
+    <string name="analysis_emotion_admiration">Admiración</string>
+    <string name="analysis_emotion_amusement">Diversión</string>
+    <string name="analysis_emotion_anger">Ira</string>
+    <string name="analysis_emotion_annoyance">Molestia</string>
+    <string name="analysis_emotion_approval">Aprobación</string>
+    <string name="analysis_emotion_caring">Cariño</string>
+    <string name="analysis_emotion_confusion">Confusión</string>
+    <string name="analysis_emotion_curiosity">Curiosidad</string>
+    <string name="analysis_emotion_desire">Deseo</string>
+    <string name="analysis_emotion_disappointment">Decepción</string>
+    <string name="analysis_emotion_disapproval">Desaprobación</string>
+    <string name="analysis_emotion_disgust">Asco</string>
+    <string name="analysis_emotion_embarrassment">Vergüenza</string>
+    <string name="analysis_emotion_excitement">Entusiasmo</string>
+    <string name="analysis_emotion_fear">Miedo</string>
+    <string name="analysis_emotion_gratitude">Gratitud</string>
+    <string name="analysis_emotion_grief">Duelo</string>
+    <string name="analysis_emotion_joy">Alegría</string>
+    <string name="analysis_emotion_love">Amor</string>
+    <string name="analysis_emotion_nervousness">Nerviosismo</string>
+    <string name="analysis_emotion_optimism">Optimismo</string>
+    <string name="analysis_emotion_pride">Orgullo</string>
+    <string name="analysis_emotion_realization">Darse cuenta</string>
+    <string name="analysis_emotion_relief">Alivio</string>
+    <string name="analysis_emotion_remorse">Remordimiento</string>
+    <string name="analysis_emotion_sadness">Tristeza</string>
+    <string name="analysis_emotion_surprise">Sorpresa</string>
+    <string name="analysis_emotion_neutral">Neutra</string>
+
+    <!-- Análisis: toxicidad -->
+    <string name="analysis_toxicity_toxic">Tóxico</string>
+    <string name="analysis_toxicity_severe_toxicity">Toxicidad grave</string>
+    <string name="analysis_toxicity_obscene">Obsceno</string>
+    <string name="analysis_toxicity_threat">Amenaza</string>
+    <string name="analysis_toxicity_insult">Insulto</string>
+    <string name="analysis_toxicity_identity_hate">Odio por identidad</string>
+
+    <!-- Análisis: tema -->
+    <string name="analysis_topic_arts_culture">Arte y cultura</string>
+    <string name="analysis_topic_business_entrepreneurs">Negocios y emprendedores</string>
+    <string name="analysis_topic_celebrity_pop_culture">Famosos y cultura pop</string>
+    <string name="analysis_topic_diaries_daily_life">Diarios y vida cotidiana</string>
+    <string name="analysis_topic_family">Familia</string>
+    <string name="analysis_topic_fashion_style">Moda y estilo</string>
+    <string name="analysis_topic_film_tv_video">Cine, televisión y vídeo</string>
+    <string name="analysis_topic_fitness_health">Forma física y salud</string>
+    <string name="analysis_topic_food_dining">Comida y restaurantes</string>
+    <string name="analysis_topic_gaming">Videojuegos</string>
+    <string name="analysis_topic_learning_educational">Aprendizaje y educación</string>
+    <string name="analysis_topic_music">Música</string>
+    <string name="analysis_topic_news_social_concern">Noticias y preocupación social</string>
+    <string name="analysis_topic_other_hobbies">Otras aficiones</string>
+    <string name="analysis_topic_relationships">Relaciones</string>
+    <string name="analysis_topic_science_technology">Ciencia y tecnología</string>
+    <string name="analysis_topic_sports">Deportes</string>
+    <string name="analysis_topic_travel_adventure">Viajes y aventura</string>
+    <string name="analysis_topic_youth_student_life">Juventud y vida estudiantil</string>
+
+    <!-- Análisis: NSFW -->
+    <string name="analysis_nsfw_nsfw">NSFW</string>
+    <string name="analysis_nsfw_sfw">SFW</string>
+
+    <!-- Análisis: arbitrario -->
+    <string name="analysis_arbitrary_default">Predeterminado</string>
+
+    <!-- Grupos de filtros -->
+    <string name="filter_group_logic">Lógica</string>
+    <string name="filter_group_attribute">Atributos</string>
+    <string name="filter_group_entity">Entidades</string>
+    <string name="filter_group_regex">Expresiones regulares</string>
+    <string name="filter_group_social">Social</string>
+    <string name="filter_group_ml">Aprendizaje automático</string>
+    <string name="filter_group_analysis">Análisis</string>
+
+    <!-- Direcciones del grafo social -->
+    <string name="social_graph_direction_following">Siguiendo</string>
+    <string name="social_graph_direction_followers">Seguidores</string>
+    <string name="social_graph_direction_unknown">Desconocida</string>
+    <string name="social_graph_direction_of">de</string>
+</resources>

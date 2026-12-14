@@ -1,0 +1,47 @@
+<!--
+  ~    Copyright 2026 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="inference">Inferencia</string>
+    <string name="download">Descargar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_model_title">¿Eliminar el modelo?</string>
+    <string name="delete_model_message">¿Eliminar %1$s? Tendrás que descargarlo de nuevo para usarlo.</string>
+    <string name="retry">Reintentar</string>
+    <string name="queued">En cola</string>
+    <string name="downloading">Descargando…</string>
+    <string name="download_failed">La descarga ha fallado</string>
+    <string name="load">Cargar</string>
+    <string name="loaded">Cargado</string>
+    <string name="loading">Cargando…</string>
+    <string name="load_error">Error al cargar</string>
+    <string name="ability_translation">Traducción</string>
+    <string name="ability_summary">Resumen</string>
+    <string name="load_default_model_on_launch">Cargar el modelo predeterminado al iniciar</string>
+    <string name="no_default_model">Carga un modelo para establecerlo como predeterminado</string>
+    <string name="models_run_locally">Todos los modelos se ejecutan localmente en tu dispositivo, sin conexión.</string>
+    <string name="minimum_memory">%1$d GB de RAM</string>
+    <string name="memory_warning">Este dispositivo solo tiene %1$d GB de RAM, así que el modelo puede ir lento, no cargar o provocar un fallo en tu dispositivo.</string>
+    <string name="terms_of_use_title">Condiciones de uso</string>
+    <string name="terms_of_use_message">Heron usa %1$s para ofrecer funciones de IA locales y privadas. Al descargarlo, aceptas las condiciones de uso del autor del modelo.</string>
+    <string name="terms_of_use_link">Condiciones de uso</string>
+    <string name="enable_notifications_title">Notificaciones necesarias</string>
+    <string name="enable_notifications_message">Heron muestra el progreso de descarga del modelo como una notificación. Activa las notificaciones para descargar modelos.</string>
+    <string name="enable_notifications">Activar notificaciones</string>
+    <string name="apple_intelligence_disabled">Activa Apple Intelligence en Ajustes para usar la IA en el dispositivo.</string>
+    <string name="model_preparing">Preparando el modelo en el dispositivo…</string>
+</resources>

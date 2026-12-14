@@ -1,0 +1,197 @@
+<!--
+  ~    Copyright 2024 Adetunji Dahunsi
+  ~
+  ~    Licensed under the Apache License, Version 2.0 (the "License");
+  ~    you may not use this file except in compliance with the License.
+  ~    You may obtain a copy of the License at
+  ~
+  ~        http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~    Unless required by applicable law or agreed to in writing, software
+  ~    distributed under the License is distributed on an "AS IS" BASIS,
+  ~    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~    See the License for the specific language governing permissions and
+  ~    limitations under the License.
+  -->
+
+<resources>
+    <string name="search">Buscar</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="reply">Responder</string>
+    <string name="reply_to">Responder a %1$s</string>
+    <string name="repost">Republicar</string>
+    <string name="repost_by">Republicado por %1$s</string>
+    <string name="pinned">Fijada</string>
+    <string name="liked">Te gusta</string>
+    <string name="see_more_posts">Ver más publicaciones</string>
+    <string name="dismiss">Descartar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="go_back">Volver</string>
+    <string name="hide">Ocultar</string>
+    <string name="show">Mostrar</string>
+    <string name="save">Guardar</string>
+    <string name="close">Cerrar</string>
+    <string name="done">Listo</string>
+    <string name="expand_icon">Expandir icono</string>
+    <string name="collapse_icon">Contraer icono</string>
+    <string name="notification_settings">Ajustes de notificaciones</string>
+    <string name="go_to_settings">Ir a ajustes</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="hide_label">Contenido bloqueado</string>
+    <string name="hide_label_description">Los moderadores han ocultado este contenido.</string>
+    <string name="warn_label">Aviso de contenido</string>
+    <string name="warn_label_description">Este contenido ha recibido un aviso general de los moderadores.</string>
+    <string name="no_authenticated_media_label">Inicio de sesión necesario</string>
+    <string name="no_authenticated_media_label_description">Este usuario ha pedido que su contenido solo se muestre a usuarios que hayan iniciado sesión.</string>
+    <string name="porn_label">Contenido para adultos</string>
+    <string name="porn_label_description">Imágenes sexuales explícitas.</string>
+    <string name="sexual_label">Sexualmente sugerente</string>
+    <string name="sexual_label_description">No incluye desnudez.</string>
+    <string name="nudity_label">Desnudez no sexual</string>
+    <string name="nudity_label_description">P. ej., desnudos artísticos.</string>
+    <string name="graphic_media_label">Contenido gráfico</string>
+    <string name="graphic_media_label_description">Contenido multimedia explícito o que puede resultar perturbador.</string>
+    <string name="gore_label">Contenido gráfico</string>
+    <string name="gore_label_description">Contenido multimedia explícito o que puede resultar perturbador.</string>
+    <string name="post_author_label">Etiqueta del autor de la publicación: %1$s</string>
+    <string name="unknown_label">Desconocida</string>
+    <string name="record_feed">Feed</string>
+    <string name="record_labeler">Etiquetador</string>
+    <string name="record_list">Lista</string>
+    <string name="record_post">Publicación</string>
+    <string name="record_starter_pack">Paquete de inicio</string>
+    <string name="record_document">Documento</string>
+    <string name="record_publication">Publicación</string>
+    <string name="record_event">Evento</string>
+    <string name="profile_avatar">Avatar del perfil</string>
+    <string name="viewer_state_follow">Seguir</string>
+    <string name="viewer_state_following">Siguiendo</string>
+    <string name="viewer_state_follows_you">Te sigue</string>
+    <string name="viewer_state_mute_account">Silenciar cuenta</string>
+    <string name="viewer_state_unmute_account">Dejar de silenciar la cuenta</string>
+    <string name="viewer_state_mute_reposts">Ocultar republicaciones en los feeds</string>
+    <string name="viewer_state_unmute_reposts">Mostrar republicaciones en los feeds</string>
+    <string name="viewer_state_muted">Silenciada</string>
+    <string name="block_account_dialog_title">¿Bloquear la cuenta?</string>
+    <string name="block_account_dialog_description">¿Seguro que quieres bloquear esta cuenta?</string>
+    <string name="unblock_account_dialog_title">¿Desbloquear la cuenta?</string>
+    <string name="unblock_account_dialog_description">¿Seguro que quieres desbloquear esta cuenta?</string>
+    <string name="mute_account_dialog_title">¿Silenciar la cuenta?</string>
+    <string name="mute_account_dialog_description">¿Seguro que quieres silenciar esta cuenta?</string>
+    <string name="unmute_account_dialog_title">¿Dejar de silenciar la cuenta?</string>
+    <string name="unmute_account_dialog_description">¿Seguro que quieres dejar de silenciar esta cuenta?</string>
+    <string name="viewer_state_block_account">Bloquear cuenta</string>
+    <string name="viewer_state_unblock_account">Desbloquear cuenta</string>
+    <string name="viewer_state_blocked">Bloqueada</string>
+
+    <string name="timeline_thread_oldest_first">Respuestas más antiguas primero</string>
+    <string name="timeline_thread_newest_first">Respuestas más recientes primero</string>
+    <string name="timeline_thread_top_first">Respuestas destacadas primero</string>
+    <string name="timeline_thread_order">Orden de las respuestas del hilo</string>
+
+    <string name="timeline_thread_show_replies_as_title">Mostrar respuestas como</string>
+    <string name="timeline_thread_reply_sorting_title">Ordenación de respuestas</string>
+    <string name="timeline_thread_linear">Lineal</string>
+    <string name="timeline_thread_threaded">En hilo</string>
+
+    <string name="notifications_followed_you_description">Te ha seguido</string>
+    <string name="notifications_followed_you">%1$s te ha seguido</string>
+    <string name="notifications_multiple_followed">%1$s y %2$d personas más te han seguido</string>
+    <string name="notifications_liked_your_post_description">Le ha gustado tu publicación</string>
+    <string name="notifications_liked_your_repost_description">Le ha gustado tu republicación</string>
+    <string name="notifications_liked_your_post">A %1$s le ha gustado tu publicación</string>
+    <string name="notifications_liked_your_repost">A %1$s le ha gustado tu republicación</string>
+    <string name="notifications_multiple_liked_your_post">A %1$s y a %2$d personas más les ha gustado tu publicación</string>
+    <string name="notifications_multiple_liked_your_repost">A %1$s y a %2$d personas más les ha gustado tu republicación</string>
+    <string name="notifications_reposted_your_post_description">Ha republicado tu publicación</string>
+    <string name="notifications_reposted_your_repost_description">Ha republicado tu republicación</string>
+    <string name="notifications_reposted_your_post">%1$s ha republicado tu publicación</string>
+    <string name="notifications_reposted_your_repost">%1$s ha republicado tu republicación</string>
+    <string name="notifications_multiple_reposted_your_post">%1$s y %2$d personas más han republicado tu publicación</string>
+    <string name="notifications_multiple_reposted_your_repost">%1$s y %2$d personas más han republicado tu republicación</string>
+    <string name="notifications_joined_from_your_started_pack_description">Se ha unido desde tu paquete de inicio</string>
+    <string name="notifications_joined_from_your_starter_pack">%1$s se ha unido desde tu paquete de inicio</string>
+    <string name="notifications_multiple_joined_from_your_starter_pack">%1$s y %2$d personas más se han unido desde tu paquete de inicio</string>
+    <string name="notifications_post_subscription_description">Nueva actualización de una publicación suscrita</string>
+    <string name="notifications_post_subscription">Contenido nuevo de %1$s</string>
+    <string name="notifications_multiple_post_subscription">Contenido nuevo de %1$s y %2$d personas más</string>
+    <string name="notifications_document_published_description">Nuevo documento publicado</string>
+    <string name="notifications_document_published">%1$s ha publicado un documento</string>
+    <string name="notifications_multiple_document_published">%1$s y %2$d personas más han publicado documentos</string>
+    <string name="notifications_account_verified">Tu cuenta ha sido verificada</string>
+    <string name="notifications_account_unverified">Tu cuenta ha dejado de estar verificada</string>
+    <string name="notifications_mentioned_you">%1$s te ha mencionado</string>
+    <string name="notifications_quoted_you">%1$s te ha citado</string>
+    <string name="notifications_replied_to_you">%1$s ha respondido a tu publicación</string>
+    <string name="notifications_unknown">Tienes una notificación nueva</string>
+    <string name="notifications_unknown_notification">Notificación desconocida</string>
+    <string name="notifications_liked_your_feed_description">Le ha gustado tu feed</string>
+    <string name="notifications_liked_your_feed">A %1$s le ha gustado tu feed</string>
+    <string name="notifications_multiple_liked_your_feed">A %1$s y a %2$d personas más les ha gustado tu feed</string>
+    <string name="notifications_contact_match_description">Un contacto se ha unido a Bluesky</string>
+    <string name="notifications_contact_match">%1$s, uno de tus contactos, se ha unido a Bluesky</string>
+    <string name="notifications_multiple_contact_match">%1$s y otros %2$d de tus contactos se han unido a Bluesky</string>
+    <string name="notifications_create_post">Crear publicación</string>
+
+   <string name="standard_publication_subscribe_to">Suscribirse a la publicación</string>
+   <string name="standard_publication_unsubscribe_from">Cancelar la suscripción a la publicación</string>
+
+    <string name="more_options">Más opciones</string>
+    <string name="likes">Me gusta</string>
+    <string name="reposts">Republicaciones</string>
+    <string name="followers">Seguidores</string>
+    <string name="following">Siguiendo</string>
+    <string name="blocked_accounts">Cuentas bloqueadas</string>
+    <string name="muted_accounts">Cuentas silenciadas</string>
+    <string name="feed_generator_create">Crear feed</string>
+
+    <string name="error_unresolvable_profile">Perfil no encontrado</string>
+    <string name="error_unresolvable_record">Registro no encontrado</string>
+    <string name="error_restricted_profile">No tienes acceso a este perfil</string>
+    <string name="error_unknown_notification">Notificación desconocida</string>
+    <string name="error_notification_filtered_out">Notificación filtrada</string>
+    <string name="error_muted_thread">Hilo silenciado</string>
+    <string name="error_record_creation">No se ha podido crear el registro</string>
+    <string name="error_session_switch">No se ha podido cambiar de sesión</string>
+    <string name="error_expired_session">Sesión caducada</string>
+    <string name="error_unauthorized">Solicitud no autorizada</string>
+    <string name="error_unknown">Se ha producido un error desconocido</string>
+    <string name="error_generic">Error: %1$s</string>
+
+    <string name="error_invalid_token">La sesión ha caducado. Inicia sesión de nuevo.</string>
+    <string name="error_atproto_with_error">Error del servidor: %1$s</string>
+    <string name="error_network_bad_request">Solicitud incorrecta</string>
+    <string name="error_network_unauthorized">Acceso no autorizado</string>
+    <string name="error_network_forbidden">Acceso prohibido</string>
+    <string name="error_network_not_found">Recurso no encontrado</string>
+    <string name="error_network_too_many_requests">Demasiadas solicitudes. Inténtalo de nuevo más tarde.</string>
+    <string name="error_network_server_error">Error interno del servidor</string>
+    <string name="error_network_unknown">Error del servidor (código %1$d)</string>
+
+    <string name="action_go_live">Emitir en directo</string>
+    <string name="action_end_live">Terminar el directo</string>
+    <string name="action_edit_live_status">Editar estado de directo</string>
+    <string name="action_search_posts">Buscar publicaciones</string>
+    <string name="action_copy_profile_link">Copiar enlace al perfil</string>
+    <string name="action_vibe_check">Comprobar la vibra</string>
+
+    <string name="live_badge">EN DIRECTO</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="live_status_go_live_title">Emitir en directo</string>
+    <string name="live_status_go_live_subtitle">Añade un estado de directo temporal a tu perfil. Cuando alguien toque tu avatar, verá información sobre tu evento en directo.</string>
+    <string name="live_status_url_placeholder">www.livestream.tv</string>
+    <string name="live_status_clear_url">Borrar URL</string>
+    <string name="live_status_reset_url">Restablecer URL</string>
+    <string name="live_status_enabled_services">Los siguientes servicios están activados para tu cuenta: Twitch, Streamplace, Bluecast</string>
+    <string name="live_status_url_not_supported">URL no compatible</string>
+    <string name="live_status_go_live_for">Emitir en directo durante</string>
+    <string name="live_status_you_are_live">Estás en directo</string>
+    <string name="live_status_expires_in">Caduca en %1$s</string>
+    <string name="live_status_end_live">Terminar el directo</string>
+    <string name="twitch_live_platform">Twitch</string>
+    <string name="streamplace_live_platform">Streamplace</string>
+    <string name="bluecast_live_platform">Bluecast</string>
+</resources>
